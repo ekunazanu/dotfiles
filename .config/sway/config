@@ -314,12 +314,12 @@ bindsym $mod+period opacity plus 0.05
 # Rules
 gaps inner 15
 gaps outer 15
+workspace 1 gaps outer 0
+workspace 1 gaps inner 0
+workspace 2 gaps outer 0
+workspace 2 gaps inner 0
 workspace 3 gaps outer 0
 workspace 3 gaps inner 0
-workspace 4 gaps outer 0
-workspace 4 gaps inner 0
-workspace 5 gaps outer 0
-workspace 5 gaps inner 0
 workspace 6 gaps outer 0
 workspace 6 gaps inner 0
 for_window [workspace=10] floating enabled
