@@ -386,16 +386,16 @@ bar {
     pango_markup disabled
     font pango:Inter 12px
     colors {
-        background #181a16
+        background #080f09
         statusline #cad8b1
-        separator #181a16
-        # focused_background #181a16
+        separator #080f09
+        # focused_background #080f09
         # focused_statusline #cad8b1
-        focused_workspace #181a16 #3f4536 #cad8b1
-        active_workspace #181a16 #181a16 #cad8b1
-        inactive_workspace #181a16 #181a16 #3f4536
+        focused_workspace #080f09 #3f4536 #cad8b1
+        active_workspace #080f09 #080f09 #cad8b1
+        inactive_workspace #080f09 #080f09 #3f4536
         urgent_workspace #a3332c #a3332c #cad8b1
-        binding_mode #181a16 #181a16 #cad8b1
+        binding_mode #080f09 #080f09 #cad8b1
     }
     separator_symbol |
     swaybar_command swaybar
@@ -421,16 +421,16 @@ bar {
     pango_markup disabled
     font pango:Inter 12px
     colors {
-        background #181a16
+        background #080f09
         statusline #cad8b1
-        separator #181a16
-        # focused_background #181a16
+        separator #080f09
+        # focused_background #080f09
         # focused_statusline #cad8b1
-        focused_workspace #181a16 #3f4536 #cad8b1
-        active_workspace #181a16 #181a16 #cad8b1
-        inactive_workspace #181a16 #181a16 #3f4536
+        focused_workspace #080f09 #3f4536 #cad8b1
+        active_workspace #080f09 #080f09 #cad8b1
+        inactive_workspace #080f09 #080f09 #3f4536
         urgent_workspace #a3332c #a3332c #cad8b1
-        binding_mode #181a16 #181a16 #cad8b1
+        binding_mode #080f09 #080f09 #cad8b1
     }
     swaybar_command swaybar
 #    separator_symbol |
